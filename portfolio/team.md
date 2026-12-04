@@ -27,22 +27,21 @@ After becoming a Champion Org school for FTC UK, we knew that the extra responsi
 :::col
 :::row
 :::col
-**Arthur R** - Year 12
-
-- Team Captain 
-- Lead Software Engineer 
+**Andrew B** - Year 11
+ 
+- Portfolio designer 
 :::
 
-![](res/team-photos/Arthur.jpg)
+![](res/team-photos/Andrew.jpg)
 :::
 :::row
 :::col
-**Adrian T** - Year 12
+**Charlie S** - Year 11
 
-- Lead CAD Engineer 
+- Software Engineer 
 :::
 
-![](res/team-photos/Billy.jpg)
+![](res/team-photos/Charlie.jpg)
 :::
 :::
 :::
