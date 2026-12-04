@@ -42,6 +42,17 @@ After becoming a Champion Org school for FTC UK, we knew that the extra responsi
 :::
 
 ![](res/team-photos/Charlie.jpg)
+
+:::col
+:::row
+:::col
+**Edward D** - Year 11
+ 
+-  
+:::
+
+![](res/team-photos/Ed.jpg)
+
 :::
 :::
 :::
