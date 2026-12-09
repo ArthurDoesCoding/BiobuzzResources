@@ -13,12 +13,14 @@ After becoming a Champion Org school for FTC UK, we knew that the extra responsi
 - Lead Software Engineer 
 :::
 ![](res/team-photos/Arthur.jpg)
+
 :::
 :::row
 :::col
 **Adrian T** - Year 12
 
 - Lead CAD Engineer 
+- Intake Engineer 
 :::
 ![](res/team-photos/Billy.jpg)
 :::
@@ -28,7 +30,7 @@ After becoming a Champion Org school for FTC UK, we knew that the extra responsi
 :::row
 :::col
 **Andrew B** - Year 11
- 
+ 
 - Portfolio designer 
 :::
 
@@ -47,11 +49,56 @@ After becoming a Champion Org school for FTC UK, we knew that the extra responsi
 :::row
 :::col
 **Edward D** - Year 11
- 
--  
+
+- Drivetrain Engineer 
 :::
 
 ![](res/team-photos/Ed.jpg)
+
+:::
+:::row
+:::col
+**Tom B** - Year 12
+
+- Graphic Designer 
+- Outreach officer 
+:::
+![](res/team-photos/Tom.jpg)
+:::
+:::
+
+:::
+:::row
+:::col
+**Noah N** - Year 12
+
+- Shooter Engineeer 
+:::
+![](res/team-photos/Noah.jpg)
+:::
+:::
+
+:::
+:::row
+:::col
+**Lilani P** - Year 12
+
+- CAD and CAM Engineer 
+:::
+![](res/team-photos/Lilani.jpg)
+:::
+:::
+
+:::
+:::row
+:::col
+**Mr Reid** - Teacher
+
+- Mentor  
+:::
+![](res/team-photos/Mr Reid.jpg)
+:::
+:::
 
 :::
 :::
